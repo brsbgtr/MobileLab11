@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "498581962268",
+    "project_id": "mynotesfirebase-dfa5b",
+    "storage_bucket": "mynotesfirebase-dfa5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498581962268:android:9ceaf05a9602b7e09669d9",
+        "android_client_info": {
+          "package_name": "com.example.mynotefirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZkU9L6w4YuZnZ0aGIaG1B7dS64b37yBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498581962268:android:72338ee06f7932099669d9",
+        "android_client_info": {
+          "package_name": "com.example.myynotefirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZkU9L6w4YuZnZ0aGIaG1B7dS64b37yBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
